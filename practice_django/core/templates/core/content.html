@@ -1,0 +1,22 @@
+<div class="border-bottom mt-3 text-warning">
+  <h1>HOME</h1>
+</div>
+<h2>Hello,</h2>
+<p style="text-indent:100px;">My name is <b class="text-warning">Hitesh Kumar Dahiya</b>. I am here to introduced the HOME page of this program. This is a simple beginner programme with home page, service page, skill page
+    and last but not least contact page.it is programmed by me with the help of a you tube channel named geeky shows.</p>
+<p>I am here giving you the brief introduction to this programme becuase of a beginner programme so there is nothing more special but ok it is what it is. here is home page that
+    is telling about other pages.before speaks about other pages let me tell you about base plate or the programming that are included in every page.</p>
+<p>in the base programming there is a class named container-fluid that was responsible for creating a container in which photos of owner is attached this is on the top of every page.
+    class container-fluid is used with class row to divide container in different column to add different photos in the same row.photo also used class img-thumbnail to cover photo with
+    white line.a bootstrap class bg-dark used with container to give a black background to photos. photos and just below it there is a nav bar that bring user to several pages.
+    this nav bar used sticky method to attach this nav bar to the top.</p>
+<p>After that we have service page</p>
+<p>After that we have skill page</p>
+<p>and at the end we have contact page to contact to site owner.</p>
+{% if '/2' in request.path %}
+    <p>You are at Home2</p>
+{% elif '' in request.path %}
+    <p>You are at Home</p>
+{% else %}
+    <p>not working</p>
+{% endif %}

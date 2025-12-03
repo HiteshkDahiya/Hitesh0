@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Something goes Wrong</title>
+<head>
+<body>
+    <h1>Ooops!</h1>
+    <h2>Something is gone wrong because output is not there!</h2>
+    <h3>Improve Your Code and reload>></h3>

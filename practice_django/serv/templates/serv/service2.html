@@ -1,0 +1,115 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}
+Services
+{% endblock %}
+
+{% block content1 %}
+    {% include 'core/content.html' %}
+{% if '/contact' in request.path %}
+    <p>You are at contact</p>
+{% else %}
+    <p>not working</p>
+{% endif %}
+{% endblock %}
+
+{% block content2 %}
+{% if '/contact' in request.path %}
+    <p>You are at contact</p>
+{% else %}
+    <p>not working</p>
+{% endif %}
+<div class="border-bottom text-warning mt-3">
+  <h1>SERVICES</h1>
+  <p>Current URL: {{ request.path }}</p>
+</div>
+
+<div class="container-fluid text-white text-center mt-3">
+  <div class="row">
+    <div class="col-sm-4 mt-3 mt-5">
+      <i class="fa-solid fa-landmark fa-2x i-color" ></i>
+      <h3>LandMark</h3>
+      <p class="t-color" >lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-gamepad fa-2x i-color"></i>
+      <h3>GamePad</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake fa-2x i-color"></i>
+      <h3>Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake-slash fa-2x i-color"></i>
+      <h3>No Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-building fa-2x i-color"></i>
+      <h3>Building</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-store fa-2x i-color"></i>
+      <h3>Store</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-flag fa-2x i-color"></i>
+      <h3>Flag</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-fingerprint fa-2x i-color"></i>
+      <h3>Fingerprints</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-calculator fa-2x i-color"></i>
+      <h3>Calculator</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-shower fa-2x i-color"></i>
+      <h3>Shower</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-spider fa-2x i-color"></i>
+      <h3>Spider</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-snowman fa-2x i-color"></i>
+      <h3>Snowman</h3>
+      <p class="t-color" i-color>lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+</div>
+{% if '/service2' in request.path %}
+    <p>You are at Service2</p>
+{% else %}
+    <p>not working</p>
+{% endif %}
+{% endblock %}

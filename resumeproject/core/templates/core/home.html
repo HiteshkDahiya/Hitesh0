@@ -1,0 +1,24 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <img src="{% static 'core/images/pic1.jpg' %}" class="img-thumbnail" width="250px" height="150px"/>
+</div>
+<div class="text-white text-justify mx-5 px-5  " style='line-height:2rem; text-align:justify;'>
+  <h2 class="fw-bold st-font">Hello,</h2>
+  <p style="text-indent:100px;">I am <b class="st-font"> Harish Mehra</b>, Seasoned Software Engineer with 10 years of experience specializing in [Specific Area, e.g.,
+    cloud architecture, data science, etc.] and a proven track record of designing, developing, and delivering high-performance, scalable solutions. Proficient in [List
+    Key Technologies, e.g., Java, Python, AWS, Kubernetes] and adept at leading and mentoring technical teams.</p>
+  <p>Results-oriented Senior Software Engineer with a passion for building innovative and user-centric applications. Expertise in [List Key Technologies, e.g., front-end
+    development, back-end development, database management] and a strong understanding of software development lifecycles. Proven ability to deliver projects on time and within
+    budget.</p>
+  <p>Dedicated Software Engineer with a passion for building robust and scalable applications. Experienced in [List Key Technologies, e.g., C++, Java, SQL] and proficient in
+    various software development methodologies. Eager to contribute to a dynamic team and make a meaningful impact." </p>
+</div>
+<div class="text-center">
+  <a href="/contact" class="btn btn-outline-warning my-5 me-5">Hire me</a>
+  <a href="/contact" class="btn btn-outline-info my-5">Contact us</a>
+</div>
+
+{% endblock %}

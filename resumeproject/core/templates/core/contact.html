@@ -1,0 +1,57 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block content %}
+<h1 class="text-warning border-bottom my-5 mx-5">CONTACT US</h1>
+<div class="container">
+
+  <div class="row text-white">
+    <p class="mx-auto mb-5">Do you have any questions? Please do not hesitate to contact. I will come back to you within a matter of hours to help you.</p>
+    <div class="col-sm-9 text-white mb-5" >
+      <form action="">
+        <div class="row g-2">
+          <div class="mb-4 col-md-6">
+            <label for="myname">Your Name</label>
+            <input type='text' class="form-control" id="myname" />
+          </div>
+          <div class="mb-4 col-md-6">
+            <label for="myemail">Your Email*</label>
+            <input type='email' class="form-control" id="myemail" required/>
+          </div>
+        </div>
+        <div class="mb-4">
+          <label for="subject">Your Subject</label>
+          <input type="text" class="form-control" id="subject" />
+        </div>
+        <div class="mb-2">
+          <label for="discription">Your Subject*</label>
+          <textarea class="form-control" id="discription" required></textarea>
+        </div>
+        <div>
+          <button type="submit" class='btn btn-primary' >send</button>
+        </div>
+      </form>
+    </div>
+    <div class="col-sm-3 text-white mb-5" >
+      <div class="text-center mb-5">
+        <a onclick="window.open('https://maps.app.goo.gl/H2iLMeHWUyDwiUtR9','_blank')"><i class="fa-solid fa-location-dot fa-2x i-color"></i></a>
+        <p>Ranchi,Jharkhand,India</p>
+      </div>
+      <div class="text-center mb-5">
+        <i class="fa-solid fa-phone fa-2x i-color"></i>
+        <p>+91 900-000-0000</p>
+      </div>
+      <div class="text-center mb-5">
+        <a onclick="window.open('https://mail.google.com/mail/?view=cm&fs=1&to=someone@example.com','_blank')"><i class="fa-solid fa-envelope fa-2x i-color"></i></a>
+        <p>contact@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="text-center mt-5">
+  <a onclick="window.open('https://www.facebook.com', '_blank')"><i class="fa-brands fa-facebook i-color"></i></a>
+  <a onclick="window.open('https://www.linkedin.com','_blank')"><i class="fa-brands fa-linkedin i-color"></i></a>
+  <a onclick="window.open('https://www.x.com','_blank')"><i class="fa-brands fa-square-x-twitter i-color"></i></a>
+  <a onclick="window.open('https://fontawesome.com/search?o=r&ic=free&ip=brands','_blank')"><i class="fa-brands fa-google i-color"></i></a>
+</div>
+{% endblock %}

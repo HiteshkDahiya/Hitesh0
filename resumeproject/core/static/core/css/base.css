@@ -1,0 +1,23 @@
+.st-font{
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html,
+body{
+    height:100%;
+}
+
+.container-fluid{
+    min-height:100%;
+}
+
+/*icon color*/
+.i-color{
+    color: red;
+}
+/*ss color*/
+.sc{
+    color: green;
+}

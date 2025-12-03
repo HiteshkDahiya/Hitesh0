@@ -1,0 +1,15 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}
+    Course
+{% endblock %}
+
+{% block css %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'css/course/course.css' %}" />
+{% endblock %}
+
+{% block content %}
+    <h2>I am Course Page.</h2>
+{% endblock %}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/venv" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="Testing" />
+    <orderEntry type="module" module-name="python_practice" />
+    <orderEntry type="module" module-name="python" />
+    <orderEntry type="module" module-name="my_tennis_club" />
+    <orderEntry type="module" module-name="DjangoTutorial" />
+    <orderEntry type="module" module-name="DjangoProjects" />
+    <orderEntry type="module" module-name="django_0" />
+  </component>
+</module>

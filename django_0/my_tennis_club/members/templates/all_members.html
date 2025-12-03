@@ -1,0 +1,26 @@
+{% extends "master.html" %}
+
+{% block title%}
+    My tennis Club team Members:
+{% endblock %}
+
+{% block content%}
+    {% comment %} <p>go to <a href='/'>HOME</a></p>  {% endcomment %}
+
+    {% comment %} <h1>Members</h1>
+
+    <ul>
+        {%for x in mymembers%}
+            <li><a href="details/{{x.id}}">{{x.firstname}} {{x.lastname}}</a></li>
+        {% endfor %}
+    </ul> {% endcomment %} 
+    <div class = 'mycard'>
+        <h1>MEMBERS</h1>
+        <ul>
+            {% for x in mymembers%}
+                <li onclick="window.location = 'details/{{x.slug}}'">{{x.firstname}}{{x.lastname}}</li>
+            {% endfor %}
+        </ul>
+    </div>
+{% endblock %}
+

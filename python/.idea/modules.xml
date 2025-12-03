@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../django_0/.idea/django_0.iml" filepath="$PROJECT_DIR$/../django_0/.idea/django_0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp1/.idea/dp1.iml" filepath="$PROJECT_DIR$/../dp1/.idea/dp1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp2/.idea/dp2.iml" filepath="$PROJECT_DIR$/../dp2/.idea/dp2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp3/.idea/dp3.iml" filepath="$PROJECT_DIR$/../dp3/.idea/dp3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp4/.idea/dp4.iml" filepath="$PROJECT_DIR$/../dp4/.idea/dp4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp5/.idea/dp5.iml" filepath="$PROJECT_DIR$/../dp5/.idea/dp5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../dp6/.idea/dp6.iml" filepath="$PROJECT_DIR$/../dp6/.idea/dp6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../practice_django/.idea/practice_django.iml" filepath="$PROJECT_DIR$/../practice_django/.idea/practice_django.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/python.iml" filepath="$PROJECT_DIR$/.idea/python.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../resumeproject/.idea/resumeproject.iml" filepath="$PROJECT_DIR$/../resumeproject/.idea/resumeproject.iml" />
+    </modules>
+  </component>
+</project>

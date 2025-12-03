@@ -1,0 +1,2 @@
+
+This will overwrite everthing that exists in welcome.txt

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Testing File</title>
+</head>
+
+<body>
+    <p>go to <a href='/'>HOME</a></p>
+    {% autoescape off%}
+        <h1>{{heading}}</h1>
+    {% endautoescape %}
+    <h3>This is table of Members:</h3>
+    <table border='1'>
+        <tr>
+            <th>ID</th>
+            <th>Firtname</th>
+            <th>Lastname</th>
+            {% comment %}
+                This is a comment to test comment templatetag;
+            {% endcomment %}
+            <th>Joined Date</th>
+        </tr>
+        {% for x in mymembers %}
+        {% ifchanged %}
+        <tr>
+            <td style='color:{% cycle 'red' 'grey' 'pink' 'blue' %};'>{{x.id}}</td>
+            <td>{{x.firstname}}</td>
+            <td>{{x.lastname}}</td>
+            <td>{{x.joined_date}}</td>
+        </tr>
+        {% endifchanged %}
+        {% endfor %}  
+        <tr>
+            {% with firstname='Hitesh' %}
+            <td>{{firstname}}</td>
+            {% endwith %}
+        </tr>       
+    </table>
+    {% regroup cars by brand as new_list %}
+    {% for x in new_list%}
+        <h1>{{x.grouper}}</h1>
+        {% for y in x.list %}
+        <p style='background:{% cycle 'red' 'grey' 'skyblue' 'yellow'%};'>{{y.model}}: {{y.year}}</p>
+        {% if y.model == 'model2' %}
+            {% resetcycle %}
+        {% endif %}
+        {% endfor %}
+    {% endfor %}
+    <h1>{% now "d-m-Y  H:i:s" %}</h1>
+    {#% verbatim mycode %#}
+        <h1>
+            {% templatetag openblock %}
+                extends
+            {% templatetag closeblock %}
+        </h1>
+    {#% endverbatim mycode %#}
+    {% for x in fruits %}
+        <h3>{{x|escapejs}}</h3>
+    {% endfor %}
+    {% for x in cars|dictsort:'year' %}
+        <p>{{x.year}}:{{x.brand}}-{{x.model}}</p>
+    {% endfor %}
+    <h3>You have {{x}} life{{x|pluralize}}.</h3>
+    <pre>This is me{{x|rjust:30}}</pre>
+    <h3>{{date|timeuntil}}</h3>
+    <p>{{y|linebreaks}}</p>
+    <p>The first Name from the list is {% firstof '' 'hitesh' 'Manan'%}</p>
+    <p>{% lorem 5 p %}</p>
+    <P>Hello my name is <br /> hitesh.</p>
+    {% include 'footer.html' with firstname='Hitesh' lastname='Dahiya'%}
+    
+</body>
+
+</html>

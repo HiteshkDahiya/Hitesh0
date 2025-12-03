@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'core/css/all.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'core/css/bootstrap.css' %}" />
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+    {% block css %}
+      <link rel="stylesheet" href="{% static 'core/css/base.css' %}" />
+    {% endblock %}
+</head>
+<body>
+<!--    <h2>I am home Page <i class="fa-brands fa-web-awesome fa-2xl"></i></h2>-->
+    <div class="container-fluid bg-dark">
+      <div class="row">
+        <div class="col-sm-2">
+          <div class="border-end border-warning h-100">
+            <div class="text-center">
+              <img src="{% static 'core/images/pic1.jpg' %}" class="img-fluid rounded-circle  mt-5" width='100px' height='100px'/>
+              <h2 class="text-white mt-3 st-font">Harish Mehra</h2>
+            </div>
+            <hr class="border-light text-white"/>
+            <nav class="nav flex-column text-center">
+              <a href="/" class="nav-link">Home</a>
+              <a href="/services" class="nav-link">Services</a>
+              <a href="/skills" class="nav-link">Skills</a>
+              <a href="/contact" class="nav-link">Contact</a>
+            </nav>
+          </div>
+        </div>
+        <div class="col-sm-10">
+                {% block content %} {% endblock %}
+        </div>
+      </div>
+    </div>
+    <script src="{% static 'core/js/all.min.js' %}"></script>
+    <script src="{% static 'core/js/bootstrap.js' %}"></script>
+    <script src="{% static 'core/js/jquery.js' %}"></script>
+    <script src="{% static 'core/js/popper.js' %}"></script>
+</body>
+</html>

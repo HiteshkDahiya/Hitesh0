@@ -1,0 +1,456 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}
+contact
+{% endblock %}
+
+{% block content1 %}
+
+{% if '/contact' in request.path %}
+<div class="border-bottom mt-3 text-warning">
+  <h1>CONTACT</h1>
+</div>
+
+<div class="container-fluid text-white">
+    <div class="row">
+        <div class="col-sm-9">
+          <form action="">
+            <div class="row g-3">
+                <div class="col-sm-6 my-4">
+                    <label for="name" >Name</label>
+                    <input class='form-control' type="text" placeholder="Name" id="Name" />
+                </div>
+                <div class="col-sm-6 my-4">
+                    <label for="email" >Email</label>
+                    <input class='form-control' type="text" placeholder="Email" id="email" />
+                </div>
+            </div>
+            <label for="subject" >Subject</label>
+            <input class="form-control" type="text" placeholder="Subject" id="subject" />
+            <div class="my-4">
+                <label for="description" >Description</label>
+               <textarea class="form-control" placeholder="Description" id="description"></textarea>
+                <button type="submit" onclick="" class="btn btn-primary mt-2">Submit</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-sm-3 my-4">
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-location-dot fa-2x i-color"></i>
+            <p>Ranchi,jharkhand,India</p>
+          </div>
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-phone fa-2x i-color"></i>
+            <p>+91 900-000-0000</p>
+          </div>
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-envelope fa-2x i-color"></i>
+            <p>examplemail@xmail.com</p>
+          </div>
+        </div>
+    </div>
+    <div class="text-center" style="color:red;">
+        <i class="fa-brands fa-2x fa-instagram"></i>
+        <i class="fa-brands fa-2x fa-facebook"></i>
+        <i class="fa-brands fa-2x fa-google"></i>
+        <i class="fa-brands fa-2x fa-x-twitter"></i>
+    </div>
+</div>
+
+
+{% elif '' in request.path %}
+{% include 'core/content.html' %}
+
+
+{% elif '/services' in request.path %}
+<div class="border-bottom text-warning mt-3">
+  <h1>SERVICES</h1>
+</div>
+
+<div class="container-fluid text-white text-center mt-3">
+  <div class="row">
+    <div class="col-sm-4 mt-3 mt-5">
+      <i class="fa-solid fa-landmark fa-2x i-color" ></i>
+      <h3>LandMark</h3>
+      <p class="t-color" >lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-gamepad fa-2x i-color"></i>
+      <h3>GamePad</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake fa-2x i-color"></i>
+      <h3>Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake-slash fa-2x i-color"></i>
+      <h3>No Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-building fa-2x i-color"></i>
+      <h3>Building</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-store fa-2x i-color"></i>
+      <h3>Store</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-flag fa-2x i-color"></i>
+      <h3>Flag</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-fingerprint fa-2x i-color"></i>
+      <h3>Fingerprints</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-calculator fa-2x i-color"></i>
+      <h3>Calculator</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-shower fa-2x i-color"></i>
+      <h3>Shower</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-spider fa-2x i-color"></i>
+      <h3>Spider</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-snowman fa-2x i-color"></i>
+      <h3>Snowman</h3>
+      <p class="t-color" >lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+</div>
+
+
+{% elif '/skill' in request.path %}
+<div class="border-bottom mt-3 text-warning">
+  <h1>SKILLS</h1>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Python</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-danger" style="width: 100%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">100%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Django</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 90%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">90%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">C#</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 85%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">85%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Js,Css</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Javascript</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Java</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Bootstrap</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 60%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">60%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Selenium</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 50%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">50%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color"  style="color: #ddda1e;">ML</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 40%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">40%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">SQ1</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 40%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">40%</div>
+  </div>
+</div>
+
+
+{% endif %}
+{% endblock %}
+{% block content2 %}
+{% if '/contact2' in request.path %}
+<div class="border-bottom mt-3 text-warning">
+  <h1>CONTACT</h1>
+</div>
+
+<div class="container-fluid text-white">
+    <div class="row">
+        <div class="col-sm-9">
+          <form action="">
+            <div class="row g-3">
+                <div class="col-sm-6 my-4">
+                    <label for="name" >Name</label>
+                    <input class='form-control' type="text" placeholder="Name" id="Name" />
+                </div>
+                <div class="col-sm-6 my-4">
+                    <label for="email" >Email</label>
+                    <input class='form-control' type="text" placeholder="Email" id="email" />
+                </div>
+            </div>
+            <label for="subject" >Subject</label>
+            <input class="form-control" type="text" placeholder="Subject" id="subject" />
+            <div class="my-4">
+                <label for="description" >Description</label>
+               <textarea class="form-control" placeholder="Description" id="description"></textarea>
+                <button type="submit" onclick="" class="btn btn-primary mt-2">Submit</button>
+            </div>
+          </form>
+        </div>
+        <div class="col-sm-3 my-4">
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-location-dot fa-2x i-color"></i>
+            <p>Ranchi,jharkhand,India</p>
+          </div>
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-phone fa-2x i-color"></i>
+            <p>+91 900-000-0000</p>
+          </div>
+          <div class="my-4 text-center">
+            <i class="fa-solid fa-envelope fa-2x i-color"></i>
+            <p>examplemail@xmail.com</p>
+          </div>
+        </div>
+    </div>
+    <div class="text-center" style="color:red;">
+        <i class="fa-brands fa-2x fa-instagram"></i>
+        <i class="fa-brands fa-2x fa-facebook"></i>
+        <i class="fa-brands fa-2x fa-google"></i>
+        <i class="fa-brands fa-2x fa-x-twitter"></i>
+    </div>
+</div>
+
+
+{% elif '' in request.path %}
+{% include 'core/content.html' %}
+
+
+{% elif '/services2' in request.path %}
+<div class="border-bottom text-warning mt-3">
+  <h1>SERVICES</h1>
+</div>
+
+<div class="container-fluid text-white text-center mt-3">
+  <div class="row">
+    <div class="col-sm-4 mt-3 mt-5">
+      <i class="fa-solid fa-landmark fa-2x i-color" ></i>
+      <h3>LandMark</h3>
+      <p class="t-color" >lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-gamepad fa-2x i-color"></i>
+      <h3>GamePad</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake fa-2x i-color"></i>
+      <h3>Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-handshake-slash fa-2x i-color"></i>
+      <h3>No Handshake</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-building fa-2x i-color"></i>
+      <h3>Building</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-store fa-2x i-color"></i>
+      <h3>Store</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-flag fa-2x i-color"></i>
+      <h3>Flag</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-fingerprint fa-2x i-color"></i>
+      <h3>Fingerprints</h3>
+      <p class="t-color" style="color: silver;">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-calculator fa-2x i-color"></i>
+      <h3>Calculator</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-shower fa-2x i-color"></i>
+      <h3>Shower</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-spider fa-2x i-color"></i>
+      <h3>Spider</h3>
+      <p class="t-color">lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+    <div class="col-sm-4 mt-5">
+      <i class="fa-solid fa-snowman fa-2x i-color"></i>
+      <h3>Snowman</h3>
+      <p class="t-color" >lorem The sun dipped below the horizon, painting the sky in shades of orange and purple. A cool breeze rustled through the trees, carrying the scent of fresh earth and
+        blooming flowers.</p>
+    </div>
+  </div>
+</div>
+
+
+{% elif '/skill2' in request.path %}
+<div class="border-bottom mt-3 text-warning">
+  <h1>SKILLS</h1>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Python</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-danger" style="width: 100%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">100%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Django</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 90%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">90%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">C#</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 85%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">85%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Js,Css</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Javascript</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Java</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 80%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="80">80%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Bootstrap</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar bg-info progress-bar-striped" style="width: 60%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">60%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">Selenium</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 50%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">50%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color"  style="color: #ddda1e;">ML</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 40%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">40%</div>
+  </div>
+</div>
+
+<div class="my-4 text-white text-center">
+  <h2 class="mx-5 text-start i-color" style="color: #ddda1e;">SQ1</h2>
+  <div class="progress mx-5">
+    <div class="progress-bar progress-bar-animated progress-bar-striped" style="width: 40%;" role='progressbar' aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">40%</div>
+  </div>
+</div>
+
+
+{% endif %}
+{% endblock %}
